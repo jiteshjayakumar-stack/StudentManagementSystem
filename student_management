@@ -1,0 +1,51 @@
+CREATE DATABASE student_management;
+
+-- Create student table
+CREATE TABLE students (
+    student_id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    department VARCHAR(50),
+    email VARCHAR(100) UNIQUE,
+    marks DECIMAL(5,2)
+);
+
+-- Insert student records
+INSERT INTO students (name, department, email, marks)
+VALUES
+('Arun', 'ECE', 'arun@gmail.com', 85.50),
+('Priya', 'CSE', 'priya@gmail.com', 92.00),
+('Kumar', 'EEE', 'kumar@gmail.com', 78.50),
+('Divya', 'ECE', 'divya@gmail.com', 88.00);
+
+-- Display all students
+SELECT * FROM students;
+
+-- Search students by department
+SELECT * FROM students
+WHERE department = 'ECE';
+
+-- Find students scoring above 80
+SELECT * FROM students
+WHERE marks > 80;
+
+-- Update student marks
+UPDATE students
+SET marks = 90
+WHERE student_id = 1;
+
+-- Calculate average marks
+SELECT AVG(marks) AS average_marks
+FROM students;
+
+-- Count students in each department
+SELECT department, COUNT(*) AS total_students
+FROM students
+GROUP BY department;
+
+-- Sort students by marks
+SELECT * FROM students
+ORDER BY marks DESC;
+
+-- Delete a student record
+DELETE FROM students
+WHERE student_id = 4;
