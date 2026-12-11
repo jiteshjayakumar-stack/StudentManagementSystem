@@ -1,57 +1,58 @@
 Student Management System
 
-A console-based application developed using Core Java to manage student records.
+A beginner-level Student Management System developed using Core Java and PostgreSQL.
+
+1. Java Application
 
 Features
 
-- Add student details
+- Add student records
 - View all students
 - Search students by ID
 - Update student marks
 - Delete student records
 
-Technologies Used
+Technologies
 
-- Java
-- Object-Oriented Programming
+- Core Java
+- OOP Concepts
 - ArrayList
 - Scanner
 
-Concepts
-
-- Classes and Objects
-- Encapsulation
-- Loops and Conditional Statements
-- Collections Framework
-
-Objective
-
-To develop a simple student record management application using Java programming concepts. Student Management System
-
-A console-based application developed using Core Java to manage student records.
+2. SQL Database
 
 Features
 
-- Add student details
-- View all students
-- Search students by ID
-- Update student marks
-- Delete student records
+- Create student database and tables
+- Insert student records
+- Retrieve student information
+- Update and delete records
+- Filter students using conditions
+- Calculate average marks
+- Count students by department
+- Sort records using ORDER BY
 
-Technologies Used
+Technologies
 
-- Java
-- Object-Oriented Programming
-- ArrayList
-- Scanner
+- PostgreSQL
+- SQL
 
-Concepts
+Concepts Covered
 
 - Classes and Objects
 - Encapsulation
-- Loops and Conditional Statements
-- Collections Framework
+- CRUD Operations
+- Primary Key and Constraints
+- Aggregate Functions
+- GROUP BY and ORDER BY
+- WHERE Conditions
 
 Objective
 
-To develop a simple student record management application using Java programming concepts.
+To understand how Java applications and relational databases can be used to manage student information efficiently.
+
+Project Structure
+
+- StudentManagementSystem.java
+- student_management.sql
+- README.md
